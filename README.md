@@ -156,11 +156,12 @@ stockpilot_ai/
 │
 ├── agent.py
 ├── setup_database.py
-├── inventory.db
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-└── .env
+├── inventory.db       # generated locally
+├── agent.log          # generated at runtime
+└── .env               # created locally, not committed
 ```
 
 > `.env` and the virtual environment are excluded from GitHub to protect credentials and avoid unnecessary files.
