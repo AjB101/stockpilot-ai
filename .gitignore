@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+agent.log
+.DS_Store
+inventory.db
